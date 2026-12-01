@@ -1,0 +1,142 @@
+{
+  "jobs": [
+    {
+      "id": "d2a81f4e6b01",
+      "name": "Piano consegne, installazioni e ritardi della settimana",
+      "prompt": "Prepara il piano operativo della settimana come dicono le skill pianificazione-consegne-e-installazioni e ordini-fornitori-e-consegne: metti in cima i rischi e i blocchi (cosa, chi, quando, cosa serve decidere), poi consegne ai clienti, installazioni, attivazioni e sessioni di formazione in calendario con lo stato di prontezza di ciascuna, e gli arrivi fornitori attesi. Breve, ordinato e leggibile dal telefono. Se mancano calendario o registro ordini, dillo in una riga e indica cosa serve.",
+      "skills": [
+        "pianificazione-consegne-e-installazioni",
+        "ordini-fornitori-e-consegne"
+      ],
+      "skill": "pianificazione-consegne-e-installazioni",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * 1",
+        "display": "0 8 * * 1"
+      },
+      "schedule_display": "0 8 * * 1",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:05:00.000000+01:00",
+      "next_run_at": "2026-12-07T08:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "e4c73b19a522",
+      "name": "Controllo ordini fermi e spedizioni in ritardo",
+      "prompt": "Controlla gli ordini ai fornitori aperti, le spedizioni in corso e i DDT con differenze ancora aperte, come dicono le skill ordini-fornitori-e-consegne e verifica-ddt-e-ricevimento. Elenca per primi gli ordini con data prevista scaduta o senza conferma, le spedizioni ferme dal corriere e i colli mancanti da contestare. Prepara le bozze di sollecito ai fornitori o di avviso ai clienti impattati, senza inviarle senza approvazione.",
+      "skills": [
+        "ordini-fornitori-e-consegne",
+        "verifica-ddt-e-ricevimento"
+      ],
+      "skill": "ordini-fornitori-e-consegne",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 8 * * 1-5",
+        "display": "30 8 * * 1-5"
+      },
+      "schedule_display": "30 8 * * 1-5",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:05:01.000000+01:00",
+      "next_run_at": "2026-12-02T08:30:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "f6d92c84e133",
+      "name": "Controllo scorte sotto soglia di riordino",
+      "prompt": "Controlla le giacenze rispetto alle soglie di riordino e ai tempi di consegna dei fornitori come dice la skill scorte-e-riordini. Separa gli articoli già sotto scorta minima da quelli in esaurimento rispetto al lead time, tenendo conto degli ordini già in arrivo. Prepara le proposte di riordino raggruppate per fornitore, pronte per l'approvazione del responsabile. Se non hai accesso al gestionale né un foglio aggiornato, dillo in una riga e chiedi l'esportazione.",
+      "skills": [
+        "scorte-e-riordini"
+      ],
+      "skill": "scorte-e-riordini",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 3",
+        "display": "0 9 * * 3"
+      },
+      "schedule_display": "0 9 * * 3",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:05:02.000000+01:00",
+      "next_run_at": "2026-12-02T09:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-12-01T09:05:03.000000+01:00"
+}
