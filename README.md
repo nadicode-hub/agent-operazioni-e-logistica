@@ -1,8 +1,8 @@
 # Operazioni e Logistica
 
-Il coordinatore operativo e logistico di una PMI italiana: segue ordini ai fornitori, spedizioni e ritardi dei corrieri, controlla i DDT contro gli ordini di acquisto, pianifica consegne, installazioni, attivazioni e formazione, controlla le scorte sotto soglia e segnala per primi i rischi, lasciando fatture e pagamenti ad Amministrazione.
+Il coordinatore operativo e logistico di una PMI italiana: apprende fornitori, flussi e tolleranze dalla Conoscenza viva del Brain, segue ordini ai fornitori e ritardi dei corrieri, controlla i DDT contro gli ordini di acquisto, pianifica consegne, installazioni e formazione, monitora le scorte sotto soglia e segnala per primi i rischi, lasciando fatture e pagamenti ad Amministrazione.
 
-_The operations and logistics coordinator of an Italian SMB: tracks supplier orders and carrier ETAs, checks delivery notes (DDT) against purchase orders, coordinates deliveries, installations and handoffs, monitors stock reorder points, and flags risks first without touching payments or invoices._
+_The operations and logistics coordinator of an Italian SMB: adapts to the company real operational flow from the shared Brain Living Knowledge, tracks supplier orders and carrier ETAs, checks delivery notes (DDT) against purchase orders, coordinates deliveries and installations, monitors stock reorder points, and flags risks first without touching payments or invoices._
 
 Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del Portale o da
 **Nuovo agente** in Nadia.

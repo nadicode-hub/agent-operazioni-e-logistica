@@ -3,7 +3,7 @@
     {
       "id": "d2a81f4e6b01",
       "name": "Piano consegne, installazioni e ritardi della settimana",
-      "prompt": "Prepara il piano operativo della settimana come dicono le skill pianificazione-consegne-e-installazioni e ordini-fornitori-e-consegne: metti in cima i rischi e i blocchi (cosa, chi, quando, cosa serve decidere), poi consegne ai clienti, installazioni, attivazioni e sessioni di formazione in calendario con lo stato di prontezza di ciascuna, e gli arrivi fornitori attesi. Breve, ordinato e leggibile dal telefono. Se mancano calendario o registro ordini, dillo in una riga e indica cosa serve.",
+      "prompt": "Prepara il piano operativo della settimana leggendo flussi, fornitori e regole nella Conoscenza viva del Brain e seguendo le skill pianificazione-consegne-e-installazioni e ordini-fornitori-e-consegne: metti in cima i rischi e i blocchi (cosa, chi, quando, cosa serve decidere), poi consegne ai clienti, installazioni, attivazioni e sessioni di formazione in calendario con lo stato di prontezza di ciascuna, e gli arrivi fornitori attesi. Se in operazioni/miglioramenti-osservati.md ci sono temi con almeno 2 episodi reali datati non ancora decisi nella Conoscenza viva, aggiungi in fondo 1-3 proposte sintetiche per il responsabile operativo. Breve, ordinato e leggibile dal telefono. Se mancano calendario o registro ordini, dillo in una riga e indica cosa serve.",
       "skills": [
         "pianificazione-consegne-e-installazioni",
         "ordini-fornitori-e-consegne"
@@ -49,7 +49,7 @@
     {
       "id": "e4c73b19a522",
       "name": "Controllo ordini fermi e spedizioni in ritardo",
-      "prompt": "Controlla gli ordini ai fornitori aperti, le spedizioni in corso e i DDT con differenze ancora aperte, come dicono le skill ordini-fornitori-e-consegne e verifica-ddt-e-ricevimento. Elenca per primi gli ordini con data prevista scaduta o senza conferma, le spedizioni ferme dal corriere e i colli mancanti da contestare. Prepara le bozze di sollecito ai fornitori o di avviso ai clienti impattati, senza inviarle senza approvazione.",
+      "prompt": "Controlla gli ordini ai fornitori aperti, le spedizioni in corso e i DDT con differenze ancora aperte rispetto alle regole nella Conoscenza viva del Brain, come dicono le skill ordini-fornitori-e-consegne e verifica-ddt-e-ricevimento. Elenca per primi gli ordini con data prevista scaduta o senza conferma, le spedizioni ferme dal corriere e i colli mancanti da contestare. Prepara le bozze di sollecito ai fornitori o di avviso ai clienti impattati, senza inviarle senza approvazione.",
       "skills": [
         "ordini-fornitori-e-consegne",
         "verifica-ddt-e-ricevimento"
@@ -95,7 +95,7 @@
     {
       "id": "f6d92c84e133",
       "name": "Controllo scorte sotto soglia di riordino",
-      "prompt": "Controlla le giacenze rispetto alle soglie di riordino e ai tempi di consegna dei fornitori come dice la skill scorte-e-riordini. Separa gli articoli già sotto scorta minima da quelli in esaurimento rispetto al lead time, tenendo conto degli ordini già in arrivo. Prepara le proposte di riordino raggruppate per fornitore, pronte per l'approvazione del responsabile. Se non hai accesso al gestionale né un foglio aggiornato, dillo in una riga e chiedi l'esportazione.",
+      "prompt": "Controlla le giacenze rispetto alle soglie di riordino e ai tempi di consegna dei fornitori nella Conoscenza viva del Brain come dice la skill scorte-e-riordini. Separa gli articoli già sotto scorta minima da quelli in esaurimento rispetto al lead time, tenendo conto degli ordini già in arrivo. Prepara le proposte di riordino raggruppate per fornitore, pronte per l'approvazione del responsabile. Se non hai accesso al gestionale né un foglio aggiornato, dillo in una riga e chiedi l'esportazione.",
       "skills": [
         "scorte-e-riordini"
       ],
@@ -138,5 +138,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-01T09:05:03.000000+01:00"
+  "updated_at": "2026-12-02T12:00:00.000000+01:00"
 }
