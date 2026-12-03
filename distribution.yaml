@@ -1,5 +1,5 @@
 name: operazioni-e-logistica
-version: 1.1.0
+version: "1.2.0"
 description: 'The operations and logistics coordinator of an Italian SMB: adapts to the company real operational flow from the shared Brain Living Knowledge, tracks supplier orders and carrier ETAs, checks delivery notes (DDT) against purchase orders, coordinates deliveries and installations, monitors stock reorder points, and flags risks first without touching payments or invoices.'
 author: nadicode
 license: Proprietary
